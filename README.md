@@ -5,15 +5,16 @@ import: https://raw.githubusercontent.com/LiaTemplates/ABCjs/main/README.md
 # Capítulo 1 — Escalas
 
 ## A Escala de Dó Maior
-```abc
+`
+:::abc
 X:1
 T:Escala de Dó Maior
 M:4/4
 L:1/4
 K:C
 C D E F | G A B c |]
-```
-
+:::
+`
 Acesse o curso em: `https://github.com/alexsandro-matias/teoria-musical/blob/main/README.md`
 
 ---
